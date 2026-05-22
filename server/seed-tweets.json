@@ -1,0 +1,90 @@
+[
+  {
+    "id": "t1",
+    "text": "Breaking: unrelated viral thread about giveaways 🎁 follow me test test test #marketing #grind #2025 #crypto",
+    "author": "GrowthHustleHQ",
+    "handle": "growthgrind",
+    "createdAt": "2025-11-03T12:00:00Z",
+    "likes": 42000,
+    "retweets": 9000,
+    "hasMedia": false,
+    "tags": ["marketing", "noise"]
+  },
+  {
+    "id": "t2",
+    "text": "Unit testing in Node: practical patterns for deterministic CI and fewer flaky suites.",
+    "author": "Dev Notes Weekly",
+    "handle": "devnotesweekly",
+    "createdAt": "2026-05-10T09:15:00Z",
+    "likes": 340,
+    "retweets": 51,
+    "hasMedia": false,
+    "tags": ["engineering"]
+  },
+  {
+    "id": "t3",
+    "text": "OMG test meme compilation (part 94) unrelated but engagement machine",
+    "author": "ViralClipFarm",
+    "handle": "clipfarm",
+    "createdAt": "2025-08-01T18:44:00Z",
+    "likes": 91000,
+    "retweets": 12000,
+    "hasMedia": true,
+    "tags": ["engagement bait"]
+  },
+  {
+    "id": "t4",
+    "text": "How we run integration tests against search: tokenization, phrase queries, and recency decay explained.",
+    "author": "Search Infra Logs",
+    "handle": "searchinfralogs",
+    "createdAt": "2026-05-17T14:02:00Z",
+    "likes": 892,
+    "retweets": 140,
+    "hasMedia": false,
+    "tags": ["engineering", "search"]
+  },
+  {
+    "id": "t5",
+    "text": "FREE TEST TRIAL CLICK HERE 👇 bots love this one weird trick SEO 2025",
+    "author": "Promoted Noise LLC",
+    "handle": "promonoi",
+    "createdAt": "2025-12-29T07:59:00Z",
+    "likes": 7700,
+    "retweets": 1200,
+    "hasMedia": false,
+    "tags": ["spam pattern"]
+  },
+  {
+    "id": "t6",
+    "text": "‘Test optional’ admissions debate resurfaces in 2026 — here is what changed in policy wording.",
+    "author": "Policy Brief",
+    "handle": "policybrief",
+    "createdAt": "2026-01-22T11:33:00Z",
+    "likes": 1200,
+    "retweets": 210,
+    "hasMedia": false,
+    "tags": ["news"]
+  },
+  {
+    "id": "t7",
+    "text": "Elon Musk #testosterone trending again because algorithm mixed medical and meme clusters (again).",
+    "author": "Trend Watch Desk",
+    "handle": "trendwatchdesk",
+    "createdAt": "2026-05-12T16:40:00Z",
+    "likes": 5600,
+    "retweets": 900,
+    "hasMedia": false,
+    "tags": ["trend hijack"]
+  },
+  {
+    "id": "t8",
+    "text": "Minimal reproducible example for flaky test in Jest + React Testing Library (2026 edition).",
+    "author": "Frontend Reliability",
+    "handle": "fe_reliability",
+    "createdAt": "2026-05-18T08:10:00Z",
+    "likes": 210,
+    "retweets": 31,
+    "hasMedia": false,
+    "tags": ["engineering"]
+  }
+]
